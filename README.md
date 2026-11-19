@@ -1,53 +1,10 @@
 Hi there, I'm Ghassen Faidi 👋
 
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+
 ### About me
 - Studying rigorous computer science & software engineering at university  
 - I'm interested in education, metacognition, technical writing and translation
 - I have a [personal blog](https://faidi.tech/)
-- I watch some old Japanese films from time to time (Ozu/Kurosawa)
 - I really like tea, but I haven't mastered making it yet.
-
-### 🌱 Currently 
-- I'm learning how to draw!
-- Studying Tim Roughgarden's Algorithms course
-- Learning Docker (fullstackopen)
-- Learning UI/UX
-- Learning French (again)
-
-### OSSU Progress
-<details>
-  <summary>Courses</summary>
-  
-- [ ] Introduction to Computer Science and Programming using Python
-- [x] Systematic Program Design
-- [ ] Class-based Program Design -- started did not complete yet
-- [x] Programming Languages
-- [ ] Object-Oriented Design
-- [ ] Software Architecture
-- [ ] The Missing Semester of Your CS Education -- started did not complete yet
-- [x] N2T part 1
-- [ ] N2T part 2
-- [x] Operating Systems: Three Easy Pieces
-- [x] Computer Networking: a Top-Down Approach
-- [ ] Algorithms --  started did not complete yet
-- [ ] Cyber Security MOOC
-- [ ] Secure Coding Specialization
-- [x] Databases
-- [x] Machine Learning
-- [ ] Computer Graphics
-- [ ] Software Engineering
-- [ ] Ethics, Technology and Engineering
-- [ ] Introduction to Intellectual Property
-- [ ] Data Privacy Fundamentals
-- [ ] Software Debugging
-- [ ] Software Testing
-- [ ] Crafting Interpreters
-- [ ] Advanced Information Security
-- [x] Fullstack Open
-- [ ] Functional Programming in Scala
-  
-</details>
-
-
-
-
